@@ -1,0 +1,117 @@
+body {
+  min-width: 1100px;
+  max-width: 1600px;
+  margin: 0 auto;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.header {
+  position: relative;
+  min-height: 720px;
+  max-height: 800px;
+  height: 100vh;
+  box-sizing: border-box;
+  padding: 30px;
+  background-color: #ffffff;
+  background-image: url("../images/background_header.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.logo {
+  position: relative;
+  width: 105px;
+  height: 39px;
+  margin-left: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 26px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  position: absolute;
+  top: 20px;
+  right: 30px;
+}
+
+.nav-link {
+  color: #000000;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.header-title {
+  position: absolute;
+  top: 183px;
+  left: 80px;
+  max-width: 709px;
+  margin: 0;
+
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 58px;
+  line-height: 72px;
+  font-weight: 500;
+  letter-spacing: -1px;
+}
+
+.span-accent {
+  display: block;
+  font-family: "Noto Serif", "Times New Roman", serif;
+  font-size: 58px;
+  line-height: 72px;
+  font-style: italic;
+  color: #ff976b;
+}
+
+.header-description {
+  position: absolute;
+  top: 355px;
+  left: 80px;
+  max-width: 683px;
+  margin: 0;
+
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.header-image {
+  position: absolute;
+  top: 124px;
+  right: 0;
+  width: 646px;
+  height: 568px;
+  content: url("../images/inside_coffee_shop.png");
+}
+
+.header-info {
+  position: absolute;
+  left: 80px;
+  right: 40px;
+  bottom: 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.header-hours {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-text {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+  color: #6f6f6f;
+}
