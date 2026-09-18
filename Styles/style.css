@@ -221,12 +221,10 @@ body {
 .footer {
   position: relative;
   min-height: 200px;
-  margin: 40px;
   padding: 40px;
   box-sizing: border-box;
   overflow: hidden;
   background-color: #d35722;
-  border-radius: 20px;
   color: #ffffff;
   display: flex;
   flex-direction: column;
