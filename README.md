@@ -18,3 +18,7 @@ Incluye encabezado, formulario de reserva y pie de página con redes sociales.
 - Adaptar diseño a pantallas móviles (responsive).
 - Añadir validación avanzada al formulario.
 - Integrar un backend para gestionar reservas reales.
+
+## Enlace de proyecto
+
+- https://nestor92dot.github.io/web_project_coffeeshop_es/
